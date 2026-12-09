@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/hero.gif" alt="Kritika Sharma — Engineering intelligence" width="100%" />
+</div>
 
-<!--
-**Kritika-Sharma7/Kritika-Sharma7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 01 / ABOUT ME
 
-Here are some ideas to get you started:
+ECE undergraduate · AI & ML enthusiast  
+Exploring the intersection of intelligent systems, software and engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 02 / TECH STACK
+
+`Python` · `C++` · `TensorFlow` · `OpenCV` · `MATLAB` · `Git` · `JavaScript`
+
+### 03 / SELECTED WORK
+
+<div align="center">
+<img src="assets/epwas.png" width="48%" alt="E-PWAS — Edge AI" />
+<a href="https://github.com/Kritika-Sharma7/minor_project_suraksha"><img src="assets/suraksha.png" width="48%" alt="Suraksha repository" /></a>
+<a href="https://github.com/Kritika-Sharma7/AirCanvas"><img src="assets/aircanvas.png" width="48%" alt="AirCanvas repository" /></a>
+<img src="assets/ofdm.png" width="48%" alt="OFDM Autoencoder" />
+</div>
+
+### 04 / CONTRIBUTION LANDSCAPE
+
+<!-- After the contribution workflow runs successfully, replace this comment with the graph image. -->
+[Explore my GitHub activity](https://github.com/Kritika-Sharma7)
+
+---
+<div align="center"><sub>DESIGNED TO LEARN. BUILT TO CREATE.</sub></div>
