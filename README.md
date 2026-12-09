@@ -2,14 +2,21 @@
   <img src="assets/hero.gif" alt="Kritika Sharma — Engineering intelligence" width="100%" />
 </div>
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ### 01 / ABOUT ME
 
-ECE undergraduate · AI & ML enthusiast  
-Exploring the intersection of intelligent systems, software and engineering.
+Final-year Electronics & Communication Engineering undergraduate.
+
+I explore AI, machine learning and intelligent systems, with a focus on building practical technology that connects software and engineering.
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### 02 / TECH STACK
 
-`Python` · `C++` · `TensorFlow` · `OpenCV` · `MATLAB` · `Git` · `JavaScript`
+<img src="assets/skills.svg" width="100%" alt="Python, C++, TensorFlow, OpenCV, MATLAB, Git, JavaScript" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ### 03 / SELECTED WORK
 
@@ -20,6 +27,8 @@ Exploring the intersection of intelligent systems, software and engineering.
 <img src="assets/ofdm.png" width="48%" alt="OFDM Autoencoder" />
 </div>
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ### 04 / CONTRIBUTION LANDSCAPE
 
 <div align="center">
@@ -28,5 +37,14 @@ Exploring the intersection of intelligent systems, software and engineering.
 
 [Explore my GitHub activity](https://github.com/Kritika-Sharma7)
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
+
+### 05 / CONNECT
+
+Interested in intelligent systems, applied AI and meaningful engineering projects.
+
+[Explore my repositories](https://github.com/Kritika-Sharma7?tab=repositories) · [GitHub profile](https://github.com/Kritika-Sharma7)
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
 <div align="center"><sub>DESIGNED TO LEARN. BUILT TO CREATE.</sub></div>
