@@ -22,7 +22,10 @@ Exploring the intersection of intelligent systems, software and engineering.
 
 ### 04 / CONTRIBUTION LANDSCAPE
 
-<!-- After the contribution workflow runs successfully, replace this comment with the graph image. -->
+<div align="center">
+  <img src="assets/contributions.svg" width="100%" alt="3D GitHub contribution landscape, updated daily" />
+</div>
+
 [Explore my GitHub activity](https://github.com/Kritika-Sharma7)
 
 ---
